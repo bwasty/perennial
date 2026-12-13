@@ -1,8 +1,10 @@
 # Changelog
 
-What changed on the public site, newest first. Releases are dated by when they were published; there are no version numbers.
+What changed on the public site, newest first. Releases are dated by when they were published; the release of 13 December 2026 is Perennial 1.0.
 
 ## 2026-12-13 · [open this version](https://bwasty.github.io/perennial/v/2026-12-13/)
+
+**Perennial 1.0.** Built in a week and released on the third Sunday of Advent: the courtyard, the Saal, the zendō and the Śiva temple are open, tested on a Mac, a Steam Deck and a Quest. Come in and light a candle.
 
 ### New Features
 - Info buttons: small blue "i" discs beside the Losung, the Advent star (in Advent), the pool, the almond tree, the hanukkiah (in its season), the ensō, the han and the dry garden. Click or tap one to read the story of what's there, with two links to the sources. H hides them.
